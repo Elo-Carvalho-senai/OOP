@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/style.css">
+    <title>Explorer Log - Pro</title>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌎 Explorer log</h1>
+            <p>Registre suas aventuras em tempo real!!</p>
+        </header>
+            
+           <div class="app">
+        <video id="webcam" autoplay playsinline></video>
+        <canvas id="canvas" style="display:none;"></canvas>
+        
+        <div class="controles">
+            <input type="text" id="legenda" placeholder="Digite uma legenda...">
+            <button id="btn-capturar">📸 Tirar Foto e Localizar</button>
+        </div>
+
+        <div id="galeria-container"></div>
+    </div>
+
+            <input type="text" id="ipt-legenda" placeholder="Onde você estava?">
+            
+            <div class="row">
+                <input type="number" id="ipt-lat" step="any" placeholder="Latitude">
+                <input type="number" id="ipt-lon" step="any" placeholder="Longitude">
+            </div>
+            
+            <button type="button" id="btn-geo" style="background: #10b981;">📍 Buscar Localização Atual</button>
+            <button id="btn-adicionar" style="margin-top: 10px;">Adicionar ao mural</button>
+        </div>
+
+        <div id="galeria" class="grid-galeria"></div>
+    </div>
+
+    <script src="script/script.js"></script>
+</body>
+</html>

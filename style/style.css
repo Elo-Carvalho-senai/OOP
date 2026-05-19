@@ -1,0 +1,106 @@
+:root {
+    --primary: #2563eb;
+    --bg: #0f172a;
+    --card-bg: #8da3c5;
+    --text: #f8fafc;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, sans-serif;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.app {
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+#webcam {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 16px;
+    background: #000;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.controles {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input {
+    padding: 14px;
+    border: 1px solid #334155;
+    background: #1e293b;
+    color: white;
+    border-radius: 10px;
+    font-size: 1rem;
+    outline: none;
+}
+
+input:focus {
+    border-color: var(--primary);
+}
+
+button {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+/* Container gerenciado pela Classe Galeria */
+#galeria-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 10px;
+}
+
+/* O novo Card solicitado pela atividade */
+.foto-card {
+    background: var(--card-bg);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+.foto-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.foto-card p, .foto-card small {
+    display: block;
+    padding: 0 16px;
+    margin: 8px 0;
+}
+
+.foto-card p {
+    font-size: 1.1rem;
+}
+
+.foto-card small {
+    color: #94a3b8;
+    margin-bottom: 16px;
+}
